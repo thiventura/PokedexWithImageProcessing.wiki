@@ -15,6 +15,6 @@
 [Deploying to iOS devices](https://flutter.io/docs/get-started/install/macos#deploy-to-ios-devices)
 
 
-## Projects
+## Related projects
 
 [App built with Flutter and Firebase (Firebase ML Vision, Firestore, and Storage)](https://github.com/cbetz/flutter-vision)
