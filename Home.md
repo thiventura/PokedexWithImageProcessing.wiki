@@ -13,6 +13,8 @@
 
 [Camera plugin](https://pub.dartlang.org/packages/camera)
 
+[Texto to Speach plugin](https://pub.dartlang.org/packages/tts)
+
 
 ## iOS
 
