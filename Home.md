@@ -4,6 +4,8 @@
 
 [Layout](https://flutter.io/docs/development/ui/layout)
 
+[Assets](https://flutter.io/docs/development/ui/assets-and-images#loading-assets)
+
 
 ## Flutter plugin
 
