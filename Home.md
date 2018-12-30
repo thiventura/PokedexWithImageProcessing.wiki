@@ -1,5 +1,20 @@
+## Basic
+
+[Initial project](https://flutter.io/docs/get-started/test-drive?tab=vscode)
+
+
 ## Flutter plugin
 
 [Tensorflow plugin](https://pub.dartlang.org/packages/tflite)
 
 [Camera plugin](https://pub.dartlang.org/packages/camera)
+
+
+## iOS
+
+[Deploying to iOS devices](https://flutter.io/docs/get-started/install/macos#deploy-to-ios-devices)
+
+
+## Projects
+
+[App built with Flutter and Firebase (Firebase ML Vision, Firestore, and Storage)](https://github.com/cbetz/flutter-vision)
