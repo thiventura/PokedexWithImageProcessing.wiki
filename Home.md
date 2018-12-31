@@ -21,6 +21,11 @@
 [Deploying to iOS devices](https://flutter.io/docs/get-started/install/macos#deploy-to-ios-devices)
 
 
+## Tensorflow
+
+[Lite converter](https://www.tensorflow.org/lite/convert/cmdline_examples)
+
+
 ## Related projects
 
 [App built with Flutter and Firebase (Firebase ML Vision, Firestore, and Storage)](https://github.com/cbetz/flutter-vision)
