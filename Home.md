@@ -24,3 +24,5 @@
 ## Related projects
 
 [App built with Flutter and Firebase (Firebase ML Vision, Firestore, and Storage)](https://github.com/cbetz/flutter-vision)
+
+[Pokédex in android using TensorFlow and Firebase’s ML Kit](https://heartbeat.fritz.ai/building-pok%C3%A9dex-in-android-using-tensorflow-lite-and-firebase-cc780848395)
